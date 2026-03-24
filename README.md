@@ -7,7 +7,10 @@
 ![Claude AI](https://img.shields.io/badge/Claude_AI-Sonnet_4-orange?logo=anthropic)
 ![Vercel](https://img.shields.io/badge/Vercel-Ready-black?logo=vercel)
 ![License](https://img.shields.io/badge/License-Proprietary-red)
+[![Live App](https://img.shields.io/badge/Live_App-arc--pm.vercel.app-brightgreen?logo=vercel)](https://arc-pm.vercel.app/)
 
+> **[Launch ARC-PM →](https://arc-pm.vercel.app/)**
+>
 > Purpose-built for the iGaming/Casino Tech sector. ARC-PM combines AI-powered GRC analysis, market entry feasibility, multilingual status reporting, and PM consolidation dashboards into a single platform.
 
 ---
